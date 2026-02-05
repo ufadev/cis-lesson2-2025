@@ -1,0 +1,45 @@
+{
+  "name": "cicd-presentation",
+  "version": "1.0.0",
+  "description": "CI/CD Fundamentals presentation built with Slidev",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export",
+    "preview": "slidev build && slidev preview",
+    "format": "prettier --write \"**/*.{md,ts,js,json,vue}\"",
+    "lint": "prettier --check \"**/*.{md,ts,js,json,vue}\"",
+    "clean": "rm -rf dist",
+    "deploy": "npm run build && npm run export",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.4.0",
+    "@slidev/theme-apple-basic": "^0.25.1",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "slidev-theme-dracula": "^0.2.0",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.0",
+    "vue-tsc": "^1.8.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "keywords": [
+    "slidev",
+    "presentation",
+    "cicd",
+    "devops",
+    "slides"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
